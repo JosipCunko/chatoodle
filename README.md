@@ -44,3 +44,5 @@ I pointed the dev/start scripts at Avast’s local CA (C:\ProgramData\Avast Soft
 Restart the app (stop the current terminal, then npm run dev). Old next dev processes will not pick this up. After restart, sign in with Google again.
 
 Longer-term, you can turn off Avast HTTPS/SSL scanning (Web Shield) or exclude Node, and then you would not need the extra CA. Do not ship NODE_TLS_REJECT_UNAUTHORIZED=0. Production (Vercel, etc.) will not have Avast in the path, so this local CA hook is only for your Windows machine.
+
+Avast itself notes that disabling HTTPS scanning reduces protection against malware delivered through HTTPS, so there is a security tradeoff
