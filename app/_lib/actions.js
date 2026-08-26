@@ -4,21 +4,13 @@ import { revalidatePath } from "next/cache";
 import {
   createContact,
   setUserOffline,
-  setUserOnline,
   updatePhoneNumber,
   createGroup,
   leaveGroupchat,
 } from "./data-service";
-import { auth, signIn, signOut } from "./auth";
+import { auth, signOut } from "./auth";
 import { supabase } from "./supabase";
 import { generateRandomInt8 } from "./utils";
-
-export async function signInAction() {
-  await signIn("google", { redirectTo: "/chat" });
-
-  const { user } = await auth();
-  await setUserOnline(user.userId);
-}
 
 export async function signOutAction() {
   const { user } = await auth();

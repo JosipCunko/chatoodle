@@ -1,6 +1,6 @@
 import GlobalContextProvider from "./_components/GlobalContextProvider";
 import "@/app/_styles/globals.css";
-import { Nunito } from "next/font/google";
+import { Playpen_Sans } from "next/font/google";
 import { Toaster } from "react-hot-toast";
 import StatusHandler from "./_components/StatusHandler";
 
@@ -9,16 +9,17 @@ export const metadata = {
   description: "A simple chat application ",
 };
 
-const nunito = Nunito({
+const PlaypenSans = Playpen_Sans({
   subsets: ["latin"],
-  display: "swap",
+  weight: ["400", "700"],
+  variable: "--font-playpensans",
 });
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="h-full">
       <body
-        className={`${nunito.className} w-full max-w-[2000px] mx-auto h-full border border-border`}
+        className={`${PlaypenSans.className} w-full max-w-[2000px] mx-auto h-full border border-border`}
       >
         <GlobalContextProvider>
           <main className="flex h-full bg-background">

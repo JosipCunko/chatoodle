@@ -5,6 +5,7 @@ import {
   differenceInDays,
   differenceInMinutes,
   format,
+  isThisYear,
   isToday,
   isYesterday,
 } from "date-fns";
@@ -67,7 +68,7 @@ export const shouldCombineMessages = (currentMsg, prevMsg) => {
 
   const timeDiff = differenceInMinutes(
     new Date(currentMsg.created_at),
-    new Date(prevMsg.created_at)
+    new Date(prevMsg.created_at),
   );
   return timeDiff < 1;
 };

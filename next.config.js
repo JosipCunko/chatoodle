@@ -2,9 +2,9 @@
 const nextConfig = {
   images: {
     domains: [
-      "hehsvfkumoypagwlignj.supabase.co",
+      "wxjppthfvoytyswxczet.supabase.co",
       "lh3.googleusercontent.com",
-      "https://hehsvfkumoypagwlignj.supabase.co/storage/v1/s3",
+      "https://wxjppthfvoytyswxczet.supabase.co/storage/v1/s3",
     ],
   },
 };
