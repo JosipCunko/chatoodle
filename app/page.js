@@ -50,21 +50,21 @@ export default async function Home() {
             {!user && (
               <Link
                 href="/login"
-                className="px-5 py-2 rounded-full text-sm font-semibold border border-border text-text-primary hover:bg-surface transition-colors"
+                className="sm:inline-block hidden px-5 py-2 rounded-full text-sm font-semibold border border-border text-text-primary hover:bg-surface transition-colors text-nowrap"
               >
                 Log in
               </Link>
             )}
             <Link
               href="/chat"
-              className="px-5 py-2 rounded-full text-sm font-bold text-text-primary transition-all hover:-translate-y-px"
+              className="px-5 py-2 rounded-full text-sm font-bold text-text-primary transition-all hover:-translate-y-px text-nowrap"
               style={{
                 background: "#FF6B4A",
                 border: "1.5px solid #23262B",
                 boxShadow: "3px 3px 0 #23262B",
               }}
             >
-              Open Chat →
+              Open Chat
             </Link>
           </div>
         </div>
